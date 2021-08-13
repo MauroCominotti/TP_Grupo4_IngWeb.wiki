@@ -19,7 +19,9 @@ Propuesta 2: BasuraInTime
 Sitio web que consolide información de los horarios de recolección de basura de todos los municipios, de manera que a partir de una zona dada en un municipio indique en que horario pasarán a recoger los residuos. A su vez, cada municipio podrá cargar, modificar y eliminar información sobre la recolección.
 
 Propuesta 3: CryptoNews
-Sitio web que reuna información acerca de las principales cryptomonedas del mercado, sus precios y estadísticas y las presente en la Home. A su vez, notifique vía alguna red social cuando el precio de una crypto moneda este sobre vendido. 
+Sitio web que reúne información acerca de las principales cryptomonedas del mercado, sus precios y estadísticas y las presente en la Home. 
+El usuario podrá ordenar criptomonedas mediante distintos conceptos, guardando la configuración de los gráficos y añadiendo a favoritos.
+Por otro lado, existirá un foro de discusión donde los usuarios podrán interactuar cargando nuevos temas de debate/consultas relacionadas al mundo Criptomonedas
 
 
 3. Revisión previa: Se debe realizar una investigación de las entregas de los grupos del año previo (pueden encontrar los enlaces a los sitios desplegados en esta misma wiki) y por cada grupo se debe indicar al menos algo positivo y algo negativo. Por último, se debe elaborar un ranking decreciente de acuerdo a una valoración personal de todos los integrantes del grupo. Nota: en caso de encontrar algún inconveniente detallar de qué se trata y no incluir el grupo en el ranking.
