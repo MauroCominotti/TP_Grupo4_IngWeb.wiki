@@ -10,18 +10,12 @@ https://github.com/MauroCominotti/TP_Grupo4_IngWeb
 
 2. Validación de la idea: Proponer en el grupo de la cátedra una idea de aplicación/sitio/comunidad que quieran desarrollar durante el transcurso de la asignatura. Los docentes tienen que aceptar la idea.
 
-Propuesta 1: SiembraYA
-Sitio web que reuna información acerca de la siembra de verduras y hortalizas.
-Donde para cada especie ofrezca información relacionada a su calendario de siembra, forma de siembra, días de cosecha, condiciones climáticas necesarias, etc.
-Permitirá generar un informe de que especies se recomienda sembrar dada una ubicación y fecha indicada 
+Idea: Rafaela Solidaria
 
-Propuesta 2: BasuraInTime
-Sitio web que consolide información de los horarios de recolección de basura de todos los municipios, de manera que a partir de una zona dada en un municipio indique en que horario pasarán a recoger los residuos. A su vez, cada municipio podrá cargar, modificar y eliminar información sobre la recolección.
-
-Propuesta 3: CryptoNews
-Sitio web que reúne información acerca de las principales cryptomonedas del mercado, sus precios y estadísticas y las presente en la Home. 
-El usuario podrá ordenar criptomonedas mediante distintos conceptos, guardando la configuración de los gráficos y añadiendo a favoritos.
-Por otro lado, existirá un foro de discusión donde los usuarios podrán interactuar cargando nuevos temas de debate/consultas relacionadas al mundo Criptomonedas
+Nuestra idea para el trabajo es crear un sitio web para publicar anuncios cuya finalidad sea ayudar a personas de bajos recursos, a través de donaciones de alimentos, posteos de ventas para recaudar dinero, etc, junto con el uso de fotos, descripción, ubicación, y contacto telefónico o por email.  
+La página se compondría por dos secciones, la principal sería el espacio de interacción entre la comunidad de usuarios, los cuales generarían el contenido diario en la plataforma. La segunda sección contemplará la subida de noticias relacionadas a obras de caridad, donaciones u otras por el estilo en la región.
+Agregaremos un registro de usuarios y filtros de búsqueda, como por ejemplo barrio, tipo (donación alimentos, donación ropa, compra/venta), evento benéfico (misas, recital, carreras, almuerzo, etc). Los usuarios registrados podrán subir contenido a la página como así también comentarlo, mientras que los no registrados sólo podrán visualizarlos.
+Con respecto al apartado de noticias, será gestionado por usuarios administradores, y contendrá las noticias más relevantes de donaciones/colaboraciones de la región, incluyendo contenido multimedia, fotos, videos, etc.
 
 
 3. Revisión previa: Se debe realizar una investigación de las entregas de los grupos del año previo (pueden encontrar los enlaces a los sitios desplegados en esta misma wiki) y por cada grupo se debe indicar al menos algo positivo y algo negativo. Por último, se debe elaborar un ranking decreciente de acuerdo a una valoración personal de todos los integrantes del grupo. Nota: en caso de encontrar algún inconveniente detallar de qué se trata y no incluir el grupo en el ranking.
