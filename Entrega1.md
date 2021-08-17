@@ -1,6 +1,6 @@
 # RafaelaColabora
 
-### Justificación del Proyecto
+## 1. Justificación del Proyecto
  
 “Rafaela Colabora” es un sitio web destinado a la difusión de donaciones o colaboraciones que sucedan en Rafaela y la región. Abarca distintos tipos de eventos, desde donaciones de alimentos hasta, eventos benéficos como misas, recitales, almuerzos, entre otros. También posee una sección destinada a las noticias de caridad más relevantes de la región.
 Dentro de las principales características del sitio, podemos distinguir:
@@ -16,6 +16,8 @@ Dentro de las principales características del sitio, podemos distinguir:
 ### Motivación: 
 Actualmente en la ciudad de Rafaela, y teniendo en cuenta la situación socioeconómica por la cual atraviesa el país, hay un gran número de personas que viven en la pobreza, bajo la indigencia, o se apoyan de ayudas sociales para poder alimentarse y vivir diariamente. Es por esto que es fundamental poder apoyar a la sociedad desde el lugar en el que uno se encuentre, y es aquí que las donaciones o las colaboraciones en Rafaela son un punto cotidiano en la ciudad. Existen muchas donaciones que a veces pasan desapercibidas o que solo se difunden gracias al boca en boca.La intención es poder canalizar gran parte de estas donaciones, ayudas, etc a través de un sitio web de manera que esto se pueda difundir hacia un espectro de personas mas grande.
 Análisis competitivo: listar qué alternativas a este proyecto existen. Estas alternativas pueden ser Online/Offline, se deben indicar 3 o 4 alternativas de cada tipo, y de cada una dar 3 ventajas y 3 desventajas.
+
+## 2. Análisis competitivo:
 Actualmente existen distintos “competidores”:
 ### ONLINE
 #### Páginas en Facebook ( Rafaela Ayuda - Rafaela Solidaria)
@@ -74,7 +76,7 @@ Difícil colocar carteles en muchas zonas de la ciudad.
 No se puede actualizar la información de los anuncios.
 Hay que buscar lugares estratégicos para lograr más alcance.
 
-### Identificación de usuarios:
+## 3. Identificación de usuarios:
 #### Clases de usuarios:
 - Administradores: Definen reglas de la comunidad y manejan roles de usuarios. Además sólo ellos pueden publicar noticias.
 - Usuarios Registrados: Personas que se registran y tienen una cuenta en el sistema. Pueden subir/comentar publicaciones y comentar noticias.
@@ -88,7 +90,7 @@ Además de ésto, Roberto pasa al terminar por la sección de noticias, para inf
 - Perfil 3
 Juan Rodriguez: tiene 25 años y al tener conocimientos en sistemas y tecnología se encarga de administrar la página “Rafaela Colabora”. Actualmente le llega la información acerca de una gran campaña de solidaridad por parte de Cáritas, quienes lograron juntar una gran cantidad de ropa para combatir el frío para las personas carenciadas en éste mes de Julio. Juan comparte la noticia por la sección de noticias de la página web, adjuntando fotos, videos y enlaces.
 Generalmente se encarga de publicar las noticias en la sección informativa de la página, y de mantener y mejorar el sitio web.
-### Escenarios de uso: 
+## 4. Escenarios de uso: 
 a. Crear publicación
 
 El usuario tiene como necesidad crear una nueva publicación que haga referencia a una donación/colaboración.
