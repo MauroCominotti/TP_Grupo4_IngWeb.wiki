@@ -1,10 +1,5 @@
 # RafaelaColabora
 
-Nuestra idea para el trabajo es crear una página web para publicar anuncios cuya finalidad sea ayudar a personas de bajos recursos, a través de donaciones de alimentos, posteos de ventas para recaudar dinero, etc, junto con el uso de fotos, descripción, ubicación, y contacto telefónico o por email. Las donaciones abarcarían sólo aquellas que estén relacionadas con el rubro alimentación e indumentaria. 
-La página se compondría por dos secciones, la principal sería el espacio de interacción entre la comunidad de usuarios, los cuales generarían el contenido diario en la plataforma. La segunda sección contemplará la subida de noticias relacionadas a obras de caridad, donaciones u otras por el estilo en la región.
-Agregaremos un registro de usuarios y filtros de búsqueda, como por ejemplo barrio, tipo (donación alimentos, donación ropa, compra/venta), evento benéfico (misas, recital, carreras, almuerzo, etc). Los usuarios registrados podrán subir contenido a la página como así también comentarlo, mientras que los no registrados sólo podrán visualizarlos.
-Con respecto al apartado de noticias, sería manejado por usuarios administradores, y contendrá las noticias más relevantes de donaciones/colaboraciones de la región, incluyendo contenido multimedia, fotos, videos, etc.
--------------------------------------------------------------------------------------------------
 ### Justificación del Proyecto
  
 “Rafaela Colabora” es un sitio web destinado a la difusión de donaciones o colaboraciones que sucedan en Rafaela y la región. Abarca distintos tipos de eventos, desde donaciones de alimentos hasta, eventos benéficos como misas, recitales, almuerzos, entre otros. También posee una sección destinada a las noticias de caridad más relevantes de la región.
