@@ -88,7 +88,7 @@ Además de ésto, Roberto pasa al terminar por la sección de noticias, para inf
 - Perfil 3
 Juan Rodriguez: tiene 25 años y al tener conocimientos en sistemas y tecnología se encarga de administrar la página “Rafaela Colabora”. Actualmente le llega la información acerca de una gran campaña de solidaridad por parte de Cáritas, quienes lograron juntar una gran cantidad de ropa para combatir el frío para las personas carenciadas en éste mes de Julio. Juan comparte la noticia por la sección de noticias de la página web, adjuntando fotos, videos y enlaces.
 Generalmente se encarga de publicar las noticias en la sección informativa de la página, y de mantener y mejorar el sitio web.
-### Escenarios de uso: Detallar los 3 escenarios de uso principales, explicando la necesidad/motivación del usuario, y los pasos para resolver dicha necesidad usando el sitio.
+### Escenarios de uso: 
 a. Crear publicación
 
 El usuario tiene como necesidad crear una nueva publicación que haga referencia a una donación/colaboración.
