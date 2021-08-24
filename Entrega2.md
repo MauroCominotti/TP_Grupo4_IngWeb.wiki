@@ -8,7 +8,7 @@ Pass: Super$Admin23
 # Diagrama de flujo de estados
 ![](https://i.imgur.com/fittaJS.png)
 
-# Diagramas de Registro y de Activación de usuarios
+# Diagramas de flujo de páginas de Registro y de Activación de usuarios
 ![](https://i.imgur.com/pUwl2l0.jpg)
 
 ![](https://i.imgur.com/74rBuZQ.jpg)
