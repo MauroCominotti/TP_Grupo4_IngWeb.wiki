@@ -3,7 +3,7 @@
 * Administrador:
 
 Usuario: superadmin 
-Pass: Super$Admin23
+Pass: Super$Admin$123
 
 # Diagrama de flujo de estados
 ![](https://i.imgur.com/fittaJS.png)
