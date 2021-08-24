@@ -6,13 +6,12 @@ Usuario: superadmin
 Pass: Super$Admin23
 
 # Diagrama de flujo de estados
-![](https://prnt.sc/1qh4azr)
+![](https://i.imgur.com/fittaJS.png)
 
 # Diagramas de Registro y de Activación de usuarios
-![](https://prnt.sc/1qh33q7)
+![](https://i.imgur.com/pUwl2l0.jpg)
 
-![](https://prnt.sc/1qh341h)
-
+![](https://i.imgur.com/74rBuZQ.jpg)
 
 
 
