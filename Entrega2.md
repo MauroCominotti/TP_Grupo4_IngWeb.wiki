@@ -3,6 +3,7 @@
 * Administrador:
 
 Usuario: superadmin 
+
 Pass: Super$Admin$123
 
 # Diagrama de flujo de estados
