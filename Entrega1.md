@@ -93,15 +93,14 @@ Generalmente se encarga de publicar las noticias en la sección informativa de l
 ## 4. Escenarios de uso: 
 a. Crear publicación
 
-El usuario tiene como necesidad crear una nueva publicación que haga referencia a una donación/colaboración.
-Para resolver esto se agrega la funcionalidad ‘Crear publicación’, la cual implica el agregado de un botón ‘Crear publicación’ que al presionarlo, si el usuario no se encuentra registrado se presentará una nueva ventana donde el usuario deberá registrarse para proseguir. De lo contrario, si ya se encuentra registrado, podrá agregar los datos principales de la publicación y paso seguido publicarla.
-Se presentará un formulario con los datos: título publicación, descripción de la publicación, foto, video, enlaces, número de teléfono, email de contacto.
+El usuario tiene como necesidad conseguir donaciones para una determinada causa. A raíz de esto surge la funcionalidad “Crear publicación”, la cual permite a un usuario crear una nueva publicación que haga referencia a una donación/colaboración. Esta funcionalidad implica el agregado de un botón ‘Crear publicación’ que al presionarlo, si el usuario no se encuentra registrado se presentará una nueva ventana donde el usuario deberá registrarse para proseguir. De lo contrario, si ya se encuentra registrado, podrá agregar los datos principales de la publicación y paso seguido publicarla. Se presentará un formulario con los datos: título publicación, descripción de la publicación, foto, video, enlaces, número de teléfono, email de contacto.
 
 b. Comentar publicación
 
-El usuario tiene como necesidad comentar una publicación. Para esto se presentará una caja de texto sobre cada publicación, donde el usuario podrá escribir un comentario. Una vez el usuario termine de escribir, podrá publicarlo haciendo click en “Comentar”, para lo cual primero se validará que el usuario se encuentre registrado, si es así entonces se procederá a publicar el comentario, de lo contrario se presentará una ventana pop up, para que se registre rápidamente en la página, y se haga efectivo luego el comentario.
+Luego de visualizar una publicación, el usuario necesita consultar por detalles respecto a cómo colaborar frente a una publicación. Para este caso se dispone de la funcionalidad ‘Comentar Publicación’, la cual, a través de una caja de texto asociada a cada publicación, el usuario podrá realizar consultas/comentarios sobre una publicación en particular. 
+Una vez el usuario termine de escribir el comentario, podrá publicarlo haciendo click en “Comentar”, para lo cual primero se validará que dicho usuario se encuentre registrado, si es así entonces se procederá a publicar el comentario, de lo contrario se presentará una ventana pop up, para que se registre rápidamente en la página, y se haga efectivo luego el comentario.
 
-c. Darle like a publicación
+c. Navegar publicaciones
 
-Un usuario registrado podrá darle like a una publicación en el foro. Esto incrementará un contador de Likes que posee la publicación en cuestión. El usuario sólo podrá darle like si es que se encuentra registrado, de lo contrario si no se encuentra registrado aparecerá en pantalla una ventana pop up, para que el usuario pueda registrarse en la página, luego podrá darle like a la publicación.
+El usuario tiene como necesidad realizar una donación/ayudar en alguna causa, por lo que debe poder navegar entre las diferentes publicaciones mediante la utilización de filtros de búsqueda. Para esto se dispone de la funcionalidad “Navegar publicaciones” la cual permite al usuario visualizar todas las publicaciones realizadas, filtrar publicaciones por diferentes categorías y finalmente acceder al detalle de la publicación seleccionada.
 
