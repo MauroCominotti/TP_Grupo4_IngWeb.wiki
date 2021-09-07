@@ -11,4 +11,4 @@ Pass: Super$Admin$123
 ![](https://i.imgur.com/HZmxxey.png)
 
 # Diagramas de flujo de páginas de Registro y de Activación de usuarios
-![](https://imgur.com/gallery/Jv4ExhO)
+![](https://i.imgur.com/vNuiaHW.png)
